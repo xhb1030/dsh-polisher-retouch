@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "One-click Prompt Polisher",
+    "description": "Adds a polish button to the composer tool row that restructures your draft into a clear prompt template (task/context/requirements/output). Fully local, zero token cost.",
+    "detail": "docs/DETAIL.md"
+  }
+}
