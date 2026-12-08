@@ -67,7 +67,7 @@ hi can you please write a python script to rename files, i'm on windows 11, don'
 ### 方式二：git clone
 
 ```bash
-git clone <本仓库地址> dsh-polisher-retouch
+git clone https://github.com/xhb1030/dsh-polisher-retouch.git
 ```
 
 然后在 DSH 插件管理中安装克隆下来的目录（同方式一第 2、3 步）。
